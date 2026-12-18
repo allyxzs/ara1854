@@ -1,0 +1,58 @@
+{
+  "depot": {
+    "x": 0,
+    "y": 0
+  },
+  "speed_kmh": 32,
+  "start_minute": 480,
+  "stops": [
+    {
+      "label": "Bakery Central",
+      "x": 2.1,
+      "y": 1.4,
+      "window_start": 480,
+      "window_end": 570,
+      "service_minutes": 8
+    },
+    {
+      "label": "Clinic Norte",
+      "x": -3.4,
+      "y": 4.2,
+      "window_start": 540,
+      "window_end": 660,
+      "service_minutes": 12
+    },
+    {
+      "label": "Bookshop Sul",
+      "x": 1.8,
+      "y": -4.6,
+      "window_start": 600,
+      "window_end": 780,
+      "service_minutes": 6
+    },
+    {
+      "label": "Office Tower",
+      "x": 5.2,
+      "y": 3.1,
+      "window_start": 540,
+      "window_end": 630,
+      "service_minutes": 10
+    },
+    {
+      "label": "Market Leste",
+      "x": 7.4,
+      "y": -1.2,
+      "window_start": 660,
+      "window_end": 840,
+      "service_minutes": 15
+    },
+    {
+      "label": "Pharmacy Oeste",
+      "x": -5.8,
+      "y": -2.4,
+      "window_start": 720,
+      "window_end": 900,
+      "service_minutes": 5
+    }
+  ]
+}
